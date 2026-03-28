@@ -65,6 +65,27 @@ typedef union {
     uint32_t value;
 } sen66_device_status;
 
+typedef struct sen66_measured_Values {
+        int16_t temperature;
+        int16_t humidity;
+        int16_t voc_index;
+        int16_t nox_index;
+        uint16_t co2;
+    struct particles_number_concentration {
+        uint16_t pm0p5;
+        uint16_t pm1p0;
+        uint16_t pm2p5;
+        uint16_t pm4p0;
+        uint16_t pm10p0;
+    } particles_mass_concentration;
+    struct particle_mass_concentration {
+        uint16_t pm1p0;
+        uint16_t pm2p5;
+        uint16_t pm4p0;
+        uint16_t pm10p0;
+    } particle_mass_concentration;
+        } sen66_measured_Values;
+
 /**
  * @brief Initialize i2c address of driver
  *
